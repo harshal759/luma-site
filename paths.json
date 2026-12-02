@@ -6,10 +6,12 @@
     "/content/luma-site/metadata:/metadata.json",
     "/content/luma-site/redirects:/redirects.json",
     "/content/luma-site/graphql:/graphql.json",
-    "/content/luma-site/placeholders:/placeholders.json"
+    "/content/luma-site/placeholders:/placeholders.json",
+    "/content/forms/af/:/forms/"
   ],
   "includes": [
     "/content/luma-site/",
-    "/content/dam/luma-site/"
+    "/content/dam/luma-site/",
+    "/content/forms/af/"
   ]
 }
